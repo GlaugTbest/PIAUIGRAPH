@@ -1,0 +1,17 @@
+{
+  "scope": "catalog",
+  "version": "20261205T203707-catalog-c10d67a9",
+  "passed": true,
+  "checkedAt": "2026-12-05T20:44:07.115Z",
+  "municipalities": 224,
+  "procedures": 25770,
+  "observations": 59,
+  "comparableProducts": 4,
+  "neo4j": {
+    "verified": true,
+    "version": "5.26.34",
+    "nodes": 47278,
+    "edges": 70436,
+    "verifiedAt": "2026-12-05T20:44:05.067Z"
+  }
+}
